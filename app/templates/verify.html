@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Verify Certificate</h2>
+{% if data %}
+    <p><b>ID:</b> {{ data.id }}</p>
+    <p><b>Name:</b> {{ data.name }}</p>
+    <p><b>Symptoms:</b> {{ data.symptoms }}</p>
+    <p><b>Days:</b> {{ data.days_required }}</p>
+    <p><b>Status:</b> {{ "Approved ✅" if data.approved else "Pending ⏳" }}</p>
+{% else %}
+    <p>Certificate not found.</p>
+{% endif %}
+{% endblock %}

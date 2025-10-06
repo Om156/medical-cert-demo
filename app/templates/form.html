@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Request Medical Certificate</h2>
+<form method="post" action="/generate">
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Symptoms:</label><br>
+    <textarea name="symptoms" required></textarea><br><br>
+
+    <button type="submit">Generate Certificate</button>
+</form>
+{% endblock %}
